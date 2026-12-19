@@ -2811,6 +2811,37 @@
         "seasonFramework": 4,
         "averageLocalDaysPerSeason": 130
       }
+    },
+    "firstAgeWorkingLore20261219": {
+      "status": "working",
+      "scope": "Development from the First Age forward. Older accounts of later Ages are archival unless expressly restored. The retired campaign remains excluded.",
+      "calendar": {
+        "status": "provisional",
+        "hoursPerDay": 32,
+        "daysPerYear": 660,
+        "hoursPerYear": 21120,
+        "seasonCount": 6,
+        "trialDaysPerSeason": 110,
+        "workingOrder": [
+          "Winter",
+          "Spring",
+          "Storm season",
+          "Magical awakening",
+          "Hot, dry season",
+          "The Darkening"
+        ],
+        "baseline": "orakanaCalendarRevision",
+        "historicalDateConversion": false
+      },
+      "records": [
+        "six-seasons-of-orakana",
+        "reservoirs-and-geological-currents",
+        "changed-landscapes-and-eldar-songs",
+        "plains-families-and-the-recall",
+        "frontier-war-and-outside-interests",
+        "seasonal-travel-harvests-and-war"
+      ],
+      "audit": "lore/2026-12-19-seasons-frontier-and-recall.md"
     }
   },
   "records": [
@@ -2830,7 +2861,8 @@
       ],
       "related": [
         "the-five-continents",
-        "natural-magic-the-worlds-breath"
+        "natural-magic-the-worlds-breath",
+        "six-seasons-of-orakana"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
@@ -3307,7 +3339,10 @@
         "atlas",
         "geography"
       ],
-      "related": [],
+      "related": [
+        "reservoirs-and-geological-currents",
+        "plains-families-and-the-recall"
+      ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
     },
@@ -3682,7 +3717,8 @@
       ],
       "related": [
         "first-age-khazari-eldar-canon-2026-12-11",
-        "first-age-rhazak-zhekrin-dhurvak-2026-12-12"
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "plains-families-and-the-recall"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
@@ -3702,7 +3738,8 @@
         "population"
       ],
       "related": [
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "changed-landscapes-and-eldar-songs"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-11"
@@ -3722,7 +3759,8 @@
         "population"
       ],
       "related": [
-        "first-age-rhazak-zhekrin-dhurvak-2026-12-12"
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "frontier-war-and-outside-interests"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
@@ -3796,7 +3834,8 @@
         "population"
       ],
       "related": [
-        "first-age-rhazak-zhekrin-dhurvak-2026-12-12"
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "frontier-war-and-outside-interests"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
@@ -4122,7 +4161,8 @@
         "population"
       ],
       "related": [
-        "first-age-rhazak-zhekrin-dhurvak-2026-12-12"
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "frontier-war-and-outside-interests"
       ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-12-14"
@@ -4248,7 +4288,9 @@
         "magic",
         "rules"
       ],
-      "related": [],
+      "related": [
+        "reservoirs-and-geological-currents"
+      ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-11-21"
     },
@@ -4265,7 +4307,10 @@
         "magic",
         "rules"
       ],
-      "related": [],
+      "related": [
+        "six-seasons-of-orakana",
+        "reservoirs-and-geological-currents"
+      ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-11-21"
     },
@@ -4316,7 +4361,9 @@
         "magic",
         "rules"
       ],
-      "related": [],
+      "related": [
+        "six-seasons-of-orakana"
+      ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-11-21"
     },
@@ -4333,7 +4380,9 @@
         "magic",
         "rules"
       ],
-      "related": [],
+      "related": [
+        "reservoirs-and-geological-currents"
+      ],
       "source": "Eryndor Edition II / consolidated canon",
       "updated": "2026-11-21"
     },
@@ -5927,7 +5976,8 @@
         "2026-12-11"
       ],
       "related": [
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "changed-landscapes-and-eldar-songs"
       ],
       "source": "Creator-approved First Age development, 2026-12-11; open items explicitly marked",
       "updated": "2026-12-11"
@@ -5948,7 +5998,9 @@
         "2026-12-11"
       ],
       "related": [
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "plains-families-and-the-recall",
+        "seasonal-travel-harvests-and-war"
       ],
       "source": "Creator-approved First Age development, 2026-12-11; open items explicitly marked",
       "updated": "2026-12-11"
@@ -5990,7 +6042,8 @@
         "2026-12-11"
       ],
       "related": [
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "seasonal-travel-harvests-and-war"
       ],
       "source": "Creator-approved First Age development, 2026-12-11; open items explicitly marked",
       "updated": "2026-12-11"
@@ -6074,7 +6127,9 @@
         "2026-12-11"
       ],
       "related": [
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "changed-landscapes-and-eldar-songs",
+        "seasonal-travel-harvests-and-war"
       ],
       "source": "Creator-approved First Age development, 2026-12-11; open items explicitly marked",
       "updated": "2026-12-11"
@@ -6125,7 +6180,9 @@
         "urakai",
         "goblins",
         "ogres",
-        "first-throne"
+        "first-throne",
+        "frontier-war-and-outside-interests",
+        "seasonal-travel-harvests-and-war"
       ],
       "source": "Creator approvals, 2026-12-12; Notion First Age Canon Revision",
       "updated": "2026-12-14"
@@ -6149,10 +6206,172 @@
       "related": [
         "first-throne",
         "magitech-and-technology",
-        "first-age-khazari-eldar-canon-2026-12-11"
+        "first-age-khazari-eldar-canon-2026-12-11",
+        "plains-families-and-the-recall"
       ],
       "source": "Creator approvals, 2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "six-seasons-of-orakana",
+      "category": "Foundations",
+      "title": "The six seasons of Orakana",
+      "summary": "The cycle predates recorded history. The magical seasons arrive together across Orakana, while weather follows local geography and hemisphere.",
+      "body": "The oldest Eldar and Khazari communities would already have lived through these seasons. What changes over time is how people prepare for them, what they remember and which warnings they take seriously.\n\nThe working calendar gives the year 660 days. Six equal spans of 110 days are a convenient trial division. The names below describe the seasons. The weather follows a reference region in Avarra and can differ on another coast, continent or hemisphere.\n\n1. **Winter.** The year opens with the full cold season. In the reference calendar winter falls within one year.\n2. **Spring.** Thaw and renewed growth begin a period of replenishment that continues through the storms.\n3. **Storm season.** Long breaks between storms are possible. Their reach, frequency, duration and violence vary by region. Storms ease toward the close. Magical storms can also occur outside this season, when they are much rarer and weaker.\n4. **Magical awakening.** Natural reservoirs reach their peak. In one valley ordinary tasks become a little easier. In another an inexperienced practitioner can wake with enough power to make a familiar spell dangerous.\n5. **Hot, dry season.** High winds bring relief on the open plains. Firmer roads favour large movements of troops, while dust, heat and the distance between water sources limit their reach.\n6. **The Darkening.** At midday the sun can still warm the land while constellations and the bright trail of the galaxy show through the sky. Shorter or weaker daylight, magical obscuration and celestial influences may all contribute. Orakana compensates for some of the lost light during part of the season. How this balances the renewal of spring and storms remains open.\n\nThe Darkening strengthens magic that already has a dark alignment. It leaves other magic and the character of its users intact. Two neighbours can experience it as a welcome season and a time of dread. For a third, it may simply be another working day.",
+      "status": "working",
+      "era": "Before and during the First Age",
+      "region": "Orakana",
+      "tags": [
+        "calendar",
+        "660 days",
+        "Darkening",
+        "storm season"
+      ],
+      "related": [
+        "eryndor-planetary-fundamentals",
+        "lunar-magic-and-moons",
+        "inherently-good-grey-and-evil-magic",
+        "reservoirs-and-geological-currents",
+        "changed-landscapes-and-eldar-songs",
+        "seasonal-travel-harvests-and-war"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "reservoirs-and-geological-currents",
+      "category": "Magic",
+      "title": "Natural reservoirs and underground currents",
+      "summary": "The source stays fixed. The ground between a person and the source helps determine how much of its power reaches them.",
+      "body": "Lesser reservoirs are present throughout the year. They are weaker than the Veiled Sea and offer no passage between worlds. Underground currents follow geological routes. Fractures, mineral seams, porous rock and buried waterways are possible paths. A distant cavern along a connected seam might receive more power than the far side of a nearby ridge.\n\nDuring the fourth season the increase can be abrupt. A person gains access to greater power but must still rely on their own knowledge, judgement and training. A novice who casts a familiar spell with their usual effort may be the person most at risk. Leaving the current’s reach removes the local advantage. Their own innate magic remains. No fixed multiplier, circular range, withdrawal penalty or exact time to fade is established.\n\nA person with sufficient natural aptitude can actually see where the magic comes from. The appearance of the source and the threshold for sight are open. Local knowledge might let someone lead a traveller there without seeing the magic themselves. Which societies can trace, interpret or map the currents remains undecided.\n\nOrakana supplies natural magic in its own right. The moons can contribute to changes in magical conditions. Their exact role in seasonal renewal remains open. Nothing here changes the Veiled Sea’s distinct roles as reservoir, regulator and natural gateway.",
+      "status": "working",
+      "era": "Before and during the First Age",
+      "region": "Orakana",
+      "tags": [
+        "natural magic",
+        "Veiled Sea",
+        "geology",
+        "aptitude"
+      ],
+      "related": [
+        "natural-magic-the-worlds-breath",
+        "lunar-magic-and-moons",
+        "magical-compatibility",
+        "veiled-inland-sea",
+        "six-seasons-of-orakana",
+        "changed-landscapes-and-eldar-songs",
+        "plains-families-and-the-recall"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "changed-landscapes-and-eldar-songs",
+      "category": "History",
+      "title": "Changed landscapes and the memory of the Eldar",
+      "summary": "In rare circumstances a road remembered in song may outlast the landscape it once crossed.",
+      "body": "The seasons recur each year. A plain could become a rainforest between campaigns. Changes on that scale are exceptional. An overnight transformation is rarer still. A season can be familiar even when a particular event passes out of living memory.\n\n**Illustrations.** A Khazari steps through a high mountain gate and sees a whale breach over what had been the floor of a broad valley. A lone shark might swim in another unexpected sea. These images leave the origin and fate of the animals, the duration of the water and the places themselves open.\n\n**Eldar tradition.** Imagine a ruin coming to light where a song places a lost settlement. An elder recognises it. Younger listeners now have something they can touch that earlier generations actually lived among. The discovery could vindicate the heart of the song while leaving the cause of the loss a mystery. No particular ruin, witness, song, date or settlement has been fixed.",
+      "status": "working",
+      "era": "Before and during the First Age",
+      "region": "Orakana",
+      "tags": [
+        "Eldar",
+        "oral history",
+        "ruins",
+        "terrain",
+        "anomalies"
+      ],
+      "related": [
+        "eldar",
+        "first-age-khazari-eldar-canon-2026-12-11-1",
+        "first-age-khazari-eldar-canon-2026-12-11-8",
+        "reservoirs-and-geological-currents",
+        "plains-families-and-the-recall"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "plains-families-and-the-recall",
+      "category": "History",
+      "title": "The plains families and the Recall",
+      "summary": "Most Khazari answer the Recall. For a few, the First Throne’s failure to investigate a warning could change where they believe their loyalties lie.",
+      "body": "**Established setting.** Underground farming predominates. Most Khazari who tend the plains around the Iron Spire live in the mountains and go out to their fields. Some keep livestock at small huts. A smaller number make their homes in mixed villages inhabited mainly by magical beings. A Khazari farming community can be part of such a village.\n\n**Working account.** Near the Veiled Sea, magic is already abundant throughout the year. In the holds the fourth season might mean little more than an easier day at the forge. Beyond the ring a family farming within a different current’s reach could experience a surge as striking as any witnessed by the Eldar. The difference follows the land. A Khazari working outside can experience it too.\n\nIn this account, farmers send word of extraordinary changes on the plains. The First Throne and its advisers dismiss the scale of their reports as exaggeration and send no one to investigate. The grievance is personal enough to last for centuries. Some who receive the Recall could remember making the report themselves.\n\nFor many, answering the Recall means going home to family. Others already have their entire family beside them on the plains. After the Throne ignored them, some see little reason to leave the people who stood by them. Neighbours can make opposite choices. A person who returns can still distrust the Throne.\n\n**Limits.** The grievance could explain individual refusals among the few who might remain outside. It establishes no village-wide refusal, named holdout, surviving lineage or later fate. How returning farmers are regarded in the holds remains open.",
+      "status": "working",
+      "era": "First Age",
+      "region": "Plains around the Iron Spire, Avarra",
+      "tags": [
+        "Khazari",
+        "Iron Spire",
+        "First Throne",
+        "Recall",
+        "disappearance"
+      ],
+      "related": [
+        "khazari",
+        "first-age-khazari-eldar-canon-2026-12-11-2",
+        "first-throne-instantaneous-magical-communication",
+        "veiled-inland-sea",
+        "reservoirs-and-geological-currents",
+        "changed-landscapes-and-eldar-songs",
+        "frontier-war-and-outside-interests"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "frontier-war-and-outside-interests",
+      "category": "History",
+      "title": "Who benefits from a longer frontier war?",
+      "summary": "An outside power could profit by prolonging a conflict whose causes already belong to the peoples fighting it.",
+      "body": "**Established history.** The Rhazak and Zhekrin first encounter hostile Khazari while looking for places to settle. Attempts to displace them and restrict settlement provoke resistance. The Dhurvak encounter begins separately when Khazari traders enter a wetland crossing uninvited. Observation, an attempt to trade and possible intimidation precede any fight. Bloodshed there remains open.\n\nIncreasing retaliatory raids and the growth of Rhazak and Zhekrin settlements in territory claimed by the Khazari are the principal pressures behind organised war. Disruption of trade, farming and mining, greater cooperation among the three peoples, deliberate Khazari expansion and deepening prejudice add to those pressures. Individual raids can still arise from a passing impulse or a personal quarrel.\n\n**Working account.** Once these grievances exist, an outside power sees greater financial advantage in a long war than in a settlement. It encourages renewed hostilities. The parties still choose whether to raid, bargain, cooperate or withdraw. The outsider’s identity, first intervention, income, methods and wider aims remain open. No people, merchant house or ruler has been identified.\n\nThe Rhazak, Zhekrin and Dhurvak remain distinct, related First Age peoples. Their familiar identities as orcs, goblins and ogres leave room for different ways of making a living in foothills, caves and wetlands. A Dhurvak ferryman might know enough about a crossing to plan an ambush there. His skill leaves room for an ordinary livelihood and does not settle the outcome of the first encounter.",
+      "status": "working",
+      "era": "First Age",
+      "region": "Avarra",
+      "tags": [
+        "Rhazak",
+        "Zhekrin",
+        "Dhurvak",
+        "trade",
+        "frontier warfare"
+      ],
+      "related": [
+        "urakai",
+        "goblins",
+        "ogres",
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "plains-families-and-the-recall",
+        "seasonal-travel-harvests-and-war"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "seasonal-travel-harvests-and-war",
+      "category": "Foundations",
+      "title": "Harvests, road knowledge and war",
+      "summary": "A reliable account of a road needs a season and a last sighting. The same holds for a ford, a pasture or a source of drinking water.",
+      "body": "**Possible consequences.** A farming family might store seed in more than one place. A village might send someone to check a ford before moving livestock. These habits could survive through generations of uneventful crossings. Growing seasons, planting dates, yields and harvest counts depend on local conditions. No single crop calendar applies across Orakana.\n\nStorms can make an army’s route impassable even while the next valley is clear. A commander who understands a local current might risk a fourth-season march. Others might wait for firmer roads in the fifth, or accept poorer visibility during the Darkening to gain an advantage in dark magic. No season guarantees victory.\n\nKhazari rail supply and underground stores can keep provisions moving beneath the mountains. The last stretch to a force on the plains can still fail at a flooded pass. Forces that live by foraging, raiding and carrying their own provisions face a different risk if the pasture or village they counted on is gone. These are planning consequences, with no particular march, disaster or military reform assigned.",
+      "status": "working",
+      "era": "First Age",
+      "region": "Avarra",
+      "tags": [
+        "farming",
+        "trade",
+        "travel",
+        "logistics",
+        "campaigning"
+      ],
+      "related": [
+        "first-age-khazari-eldar-canon-2026-12-11-2",
+        "first-age-khazari-eldar-canon-2026-12-11-4",
+        "first-age-khazari-eldar-canon-2026-12-11-8",
+        "first-age-rhazak-zhekrin-dhurvak-2026-12-12",
+        "six-seasons-of-orakana",
+        "frontier-war-and-outside-interests"
+      ],
+      "source": "Orakana development, 18–19 December 2026 · lore/2026-12-19-seasons-frontier-and-recall.md",
+      "updated": "2026-12-19"
     }
   ]
 }

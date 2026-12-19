@@ -3,6 +3,12 @@
 A zero-dependency, phone-friendly GitHub Pages reader for the Orakana fantasy world. The repository may be public even when GitHub Pages is unpublished; only the owner and authorized collaborators can commit updates.
 
 
+## First Age working lore · 19 December 2026
+
+[The six seasons, the plains and the Recall](./lore/2026-12-19-seasons-frontier-and-recall.md) brings together the continuity audit and six linked working entries in the [World Bible index](./data/world.json). It keeps the 660-day model provisional, preserves individual choices at the Recall and separates outside interference from the origins of the frontier war.
+
+Current history develops from the First Age forward. Older later-Age accounts remain archival unless expressly restored. The Rhazak, Zhekrin and Dhurvak are distinct peoples present in the First Age. The former campaign remains retired.
+
 ## OFFICIAL ORAKANA ANNIVERSARY
 
 **November 26**, annually. Officially designated on **November 26, 2026** by the creator as a real-world milestone celebrating Orakana's creation and continuing development. This commemorative date does not replace earlier project history, including the prior Eryndor development and November 23 naming decision. It is not an in-world historical date. An annual review of creative progress and future goals is an optional tradition.
@@ -21,7 +27,7 @@ The World Bible, Compendium and archives remain available through the connected 
 
 - **Website reader:** [Complete Source Vault](./vault.html) — browse source collections, read the complete text, switch to exact original markup, or full-text-search all source pages.
 - **Full provenance checklist:** [SOURCE-INVENTORY.md](./SOURCE-INVENTORY.md) — all 54 page titles and direct GitHub source links.
-- **Canonical working index:** [data/world.json](./data/world.json) — an evolving set of 151 organized worldbuilding records (as of 2026-11-23) plus links into the full archive.
+- **Canonical working index:** [data/world.json](./data/world.json) — an evolving set of 185 organized worldbuilding records (as of 2026-12-19) plus links into the full archive.
 - **Source files:** [data/source-vault](./data/source-vault) — one unabridged recovered Notion source body per document; [source-vault-index.json](./data/source-vault-index.json) catalogues them.
 
 **Scope boundary:** Some original roleplay dialogue and attachments may never have been included in Notion; this archive cannot conjure those missing parts. Nor does copying older references automatically make outdated lore current canon. The recovered source bodies are preserved as historical evidence, and current canon is interpreted with explicit supersessions.
@@ -57,7 +63,7 @@ Canon classifications:
 - `superseded` — prior archived state no longer current
 - `noncanon` — rejected or excluded idea
 
-**Protected canon constraints:** Orakana has a 50,000-km diameter and 60/40 water/land; Second Age is exactly 1,437 years and Avarran eras are Awakening/Wonder/Fire; Orcs are absent from Ages One and Two and created by southeastern Avarran dark mages in the Third Age; First Throne ancestry is genuinely undecided; no character is designated as a player character or required protagonist. Gloin Hammerfeld and his family remain established inhabitants, while the old Day 19–22 gameplay is noncanonical archive material.
+**Historical snapshot.** The following older constraints are retained for provenance. The later-Age chronology and orc origin below no longer govern the First Age. Orakana has a 50,000-km diameter and 60/40 water/land; Second Age is exactly 1,437 years and Avarran eras are Awakening/Wonder/Fire; Orcs are absent from Ages One and Two and created by southeastern Avarran dark mages in the Third Age; First Throne ancestry is genuinely undecided; no character is designated as a player character or required protagonist. Gloin Hammerfeld and his family remain established inhabitants, while the old Day 19–22 gameplay is noncanonical archive material.
 
 ## Editing without a server
 
